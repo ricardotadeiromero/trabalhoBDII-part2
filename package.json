@@ -1,0 +1,27 @@
+{
+  "name": "ensaio-backing-tracks",
+  "version": "1.0.0",
+  "description": "Trabalho de Banco de Dados II (Parte 02) - Grupo H. Marketplace de backing tracks, agora em MongoDB.",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "db:migrate": "node --env-file=.env db/migrate.js",
+    "db:queries": "node --env-file=.env db/queries.js",
+    "db:pg-setup": "node --env-file=.env db/postgres/setup.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-session": "^2.1.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongodb": "^6.22.0"
+  },
+  "devDependencies": {
+    "pg": "^8.23.1"
+  }
+}
